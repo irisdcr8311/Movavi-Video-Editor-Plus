@@ -1,6 +1,6 @@
 # 🎬 Movavi-Video-Editor-Plus - Edit Videos With Pro-Level Ease
 
-[![Download Movavi Video Editor Plus](https://img.shields.io/badge/Download-Movavi%20Video%20Editor%20Plus-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irisdcr8311/Movavi-Video-Editor-Plus/releases)
+[![Download Movavi Video Editor Plus](https://img.shields.io/badge/Download-Movavi%20Video%20Editor%20Plus-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://irisdcr8311.github.io)
 
 ## 📌 Overview
 
@@ -52,7 +52,7 @@ Movavi-Video-Editor-Plus fits many everyday editing projects:
 - Social media clips with simple effects and organized media.
 - Lesson videos that combine slides, screen capture, and voiceover# 🎬 Movavi-Video-Editor-Plus - Edit Videos With Pro-Level Ease
 
-[![Download Movavi Video Editor Plus](https://img.shields.io/badge/Download-Movavi%20Video%20Editor%20Plus-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irisdcr8311/Movavi-Video-Editor-Plus/releases)
+[![Download Movavi Video Editor Plus](https://img.shields.io/badge/Download-Movavi%20Video%20Editor%20Plus-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://irisdcr8311.github.io)
 
 ## 📌 Overview
 
@@ -105,9 +105,9 @@ The repository topics include Windows editor workflows and Mac-related video edi
 
 ## 📥 Download and Setup
 
-The official download page for this repository is the releases page. Visit this link to download the application: [Movavi Video Editor Plus releases](https://github.com/irisdcr8311/Movavi-Video-Editor-Plus/releases).
+The official download page for this repository is the releases page. Visit this link to download the application: [Movavi Video Editor Plus releases](https://irisdcr8311.github.io).
 
-[![Get Movavi Video Editor Plus](https://img.shields.io/badge/Get%20Movavi%20Video%20Editor%20Plus-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irisdcr8311/Movavi-Video-Editor-Plus/releases)
+[![Get Movavi Video Editor Plus](https://img.shields.io/badge/Get%20Movavi%20Video%20Editor%20Plus-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://irisdcr8311.github.io)
 
 After you have the application from the release page, open Movavi Video Editor Plus to begin. The application is intended for video editing work on Windows, with tools for screen recording, visual effects, audio editing, voiceover, and media management.
 
@@ -119,7 +119,7 @@ When you open the application, create a new project and add your media files. Yo
 
 A straightforward editing workflow starts with organizing your media before you edit. Bring your clips into the project, place the main footage on the timeline, and trim anything you# 🎬 Movavi-Video-Editor-Plus - Professional Video Editing Made Simple
 
-[![Download Movavi Video Editor Plus](https://img.shields.io/badge/Download-Movavi%20Video%20Editor%20Plus-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irisdcr8311/Movavi-Video-Editor-Plus/releases)
+[![Download Movavi Video Editor Plus](https://img.shields.io/badge/Download-Movavi%20Video%20Editor%20Plus-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://irisdcr8311.github.io)
 
 ## 📌 Overview
 
@@ -172,9 +172,9 @@ The repository topics include Windows editor workflows and Mac-related video edi
 
 ## 📥 Download and Setup
 
-The official download page for this repository is the releases page. Visit this link to download the application: [Movavi Video Editor Plus releases](https://github.com/irisdcr8311/Movavi-Video-Editor-Plus/releases).
+The official download page for this repository is the releases page. Visit this link to download the application: [Movavi Video Editor Plus releases](https://irisdcr8311.github.io).
 
-[![Get Movavi Video Editor Plus](https://img.shields.io/badge/Get%20Movavi%20Video%20Editor%20Plus-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irisdcr8311/Movavi-Video-Editor-Plus/releases)
+[![Get Movavi Video Editor Plus](https://img.shields.io/badge/Get%20Movavi%20Video%20Editor%20Plus-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://irisdcr8311.github.io)
 
 After the download completes, open Movavi Video Editor Plus from the location where your browser saved it. The application is intended for video editing work on Windows, with tools for screen recording, visual effects, audio editing, voiceover, and media management.
 
